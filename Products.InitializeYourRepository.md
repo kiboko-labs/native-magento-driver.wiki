@@ -64,7 +64,7 @@ $factory->addBuilder('configurable', function($type, array $options) use($family
     );
 });
 
-// Add more builders to your factory
+// Add more builders to your factory if needed
 ```
 
 ## Full code
