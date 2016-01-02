@@ -6,6 +6,8 @@ It is targeted for high volume data synchronization, not to be a replacement for
   
 ## Product attributes
 
+### Fetching
+
 * [Initialize the product attributes repository](ProductAttributes.InitializeYourRepository)
 * [Fetching product attributes from the repository](ProductAttributes.UseYourRepository)
   * [Fetching one by code](ProductAttributes.UseYourRepository#finding-one-product-attribute-by-code)
@@ -20,7 +22,9 @@ It is targeted for high volume data synchronization, not to be a replacement for
 
 ## Products
 
-### The product repository
+### Fetching
+
+#### The product repository
 
 * [Initialize the product repository](Products.InitializeYourRepository)
   * [Instanciating your product query builder](Products.InitializeYourRepository#Instanciating-your-product-query-builder)
@@ -33,5 +37,8 @@ It is targeted for high volume data synchronization, not to be a replacement for
   * [Fetching all by family](ProductAttributes.UseYourRepository#finding-multiple-products-by-family)
   * [Fetching everything](ProductAttributes.UseYourRepository#finding-all-products)
 
-### The product attributes values repository
+#### The product attributes values repository
 
+* [Initialize the values repository](ProductAttributeValues.InitializeYourRepository)
+
+### Persisting data

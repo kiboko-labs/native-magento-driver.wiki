@@ -1,6 +1,6 @@
 # Using your product repository
 
-## Finding one product by identifier (SKU)
+## Fetching one product by identifier (SKU)
 
 ```php
 <?php
@@ -14,7 +14,7 @@ use Luni\Component\MagentoDriver\Repository\ProductRepositoryInterface;
 $product = $productRepository->findOneByIdentifier('REF-012345');
 ```
 
-## Finding one product by id
+## Fetching one product by id
 
 ```php
 <?php
@@ -28,7 +28,7 @@ use Luni\Component\MagentoDriver\Repository\ProductRepositoryInterface;
 $product = $productRepository->findOneById(1337);
 ```
 
-## Finding multiple products by identifier (SKU)
+## Fetching multiple products by identifier (SKU)
 
 ```php
 <?php
@@ -42,7 +42,7 @@ use Luni\Component\MagentoDriver\Repository\ProductRepositoryInterface;
 $productList = $productRepository->findAllByIdentifier(['REF-012345', 'REF-012345-S', 'REF-012345-M', 'REF-012345-L', 'REF-456789']);
 ```
 
-## Finding multiple products by id
+## Fetching multiple products by id
 
 ```php
 <?php
@@ -56,7 +56,7 @@ use Luni\Component\MagentoDriver\Repository\ProductRepositoryInterface;
 $productList = $productRepository->findAllById([1337, 2345, 7654, 10234, 234]);
 ```
 
-## Finding multiple products by family
+## Fetching multiple products by family
 
 ```php
 <?php
@@ -72,7 +72,7 @@ use Luni\Component\MagentoDriver\Repository\ProductRepositoryInterface;
 $productList = $productRepository->findAllByFamily($family);
 ```
 
-## Finding multiple products by category
+## Fetching multiple products by category
 
 ```php
 <?php
@@ -88,7 +88,7 @@ use Luni\Component\MagentoDriver\Repository\ProductRepositoryInterface;
 $productList = $productRepository->findAllByCategory($category);
 ```
 
-## Finding multiple products by product type
+## Fetching multiple products by product type
 
 ```php
 <?php
@@ -102,7 +102,7 @@ use Luni\Component\MagentoDriver\Repository\ProductRepositoryInterface;
 $productList = $productRepository->findAllByType('simple');
 ```
 
-## Finding all products
+## Fetching all products
 
 ```php
 <?php

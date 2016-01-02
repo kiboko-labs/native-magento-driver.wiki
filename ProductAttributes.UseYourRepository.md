@@ -1,6 +1,6 @@
 # Using your product attribuets repository
 
-## Finding one product attribute by code
+## Fetching one product attribute by code
 
 ```php
 <?php
@@ -14,7 +14,7 @@ use Luni\Component\MagentoDriver\Repository\ProductAttributeRepositoryInterface;
 $productAttribute = $productAttributeRepository->findOneByCode('name');
 ```
 
-## Finding one product attribute by id
+## Fetching one product attribute by id
 
 ```php
 <?php
@@ -28,7 +28,7 @@ use Luni\Component\MagentoDriver\Repository\ProductAttributeRepositoryInterface;
 $productAttribute = $productAttributeRepository->findOneById(48);
 ```
 
-## Finding multiple product attributes by code
+## Fetching multiple product attributes by code
 
 ```php
 <?php
@@ -42,7 +42,7 @@ use Luni\Component\MagentoDriver\Repository\ProductAttributeRepositoryInterface;
 $productAttributeList = $productRepository->findAllByCode(['name', 'description', 'short_description', 'news_from_date']);
 ```
 
-## Finding multiple product attributes by id
+## Fetching multiple product attributes by id
 
 ```php
 <?php
