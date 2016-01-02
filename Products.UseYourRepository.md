@@ -102,7 +102,7 @@ use Luni\Component\MagentoDriver\Repository\ProductRepositoryInterface;
 $productList = $productRepository->findAllByType('simple');
 ```
 
-## Finding multiple products by product type
+## Finding all products
 
 ```php
 <?php
