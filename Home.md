@@ -4,10 +4,10 @@ It could be considered for some parts as an ORM and for others an ODM, due to Ma
 
 It is targeted for high volume data synchronization, not to be a replacement for Magento's native API.
   
-## Attributes
+## Product attributes
 
-* [Initialize the product attributes repository](Attributes.InitializeYourRepository)
-* [Fetching product attributes from the repository](Attributes.UseYourRepository)
+* [Initialize the product attributes repository](ProductAttributes.InitializeYourRepository)
+* [Fetching product attributes from the repository](ProductAttributes.UseYourRepository)
 
 ## Products
 
