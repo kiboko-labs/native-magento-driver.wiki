@@ -1,13 +1,22 @@
-Welcome to the native-magento-driver wiki!
+This documentation is about describing the use of a fast Magento connector, using Doctrine 2 DBAL.
 
-## Products
+It could be considered for some parts as an ORM and for others an ODM, due to Magento's EAV architecture.
 
-* [Initialize your product repository](Products.InitializeYourRepository)
-  * [Instanciating your product query builder](Products.InitializeYourRepository#Instanciating-your-product-query-builder)
-  * [Instanciating your product factory](Products.InitializeYourRepository#Instanciating-your-product-factory)
-* [Fetching attributes](Products.UseYourRepository)
+It is targeted for high volume data synchronization, not to be a replacement for Magento's native API.
   
 ## Attributes
 
-* [Fetching attributes](Attributes.UseYourRepository#Instanciating-your-attribute-query-builder)
+* [Initialize the product attributes repository](Attributes.InitializeYourRepository)
+* [Fetching product attributes from the repository](Attributes.UseYourRepository)
+
+## Products
+
+### The product repository
+
+* [Initialize the product repository](Products.InitializeYourRepository)
+  * [Instanciating your product query builder](Products.InitializeYourRepository#Instanciating-your-product-query-builder)
+  * [Instanciating your product factory](Products.InitializeYourRepository#Instanciating-your-product-factory)
+* [Fetching products from the repository](Products.UseYourRepository)
+
+### The product attributes values repository
 
