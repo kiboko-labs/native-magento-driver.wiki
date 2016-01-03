@@ -94,7 +94,7 @@ $varcharQueryBuilder = new ProductAttributeValueQueryBuilder(
     ProductAttributeValueQueryBuilder::getDefaultVariantAxisTable(),
     ProductAttributeValueQueryBuilder::getDefaultFields()
 );
-``
+```
 
 ### Instanciating your product attributes repository
 
